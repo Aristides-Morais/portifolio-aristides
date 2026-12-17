@@ -10,21 +10,21 @@ export function Badge({
   className?: string;
 }) {
   if (variant === "dot") {
-    return (
-      <span
-        className={cn(
-          "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bg-surface border border-border text-xs text-text-muted",
-          className
-        )}
-      >
-        <span className="relative flex h-2 w-2">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
-          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-        </span>
-        {children}
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bg-surface border border-border text-xs text-text-muted",
+        className
+      )}
+    >
+      <span className="relative flex h-2 w-2">
+        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-verde opacity-60" />
+        <span className="relative inline-flex rounded-full h-2 w-2 bg-verde" />
       </span>
-    );
-  }
+      {children}
+    </span>
+  );
+}
 
   if (variant === "accent") {
     return (

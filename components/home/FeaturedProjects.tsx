@@ -21,7 +21,7 @@ export function FeaturedProjects() {
             />
             <Link
               href="/projects"
-              className="group inline-flex items-center gap-2 text-sm text-accent hover:text-accent-hover transition-colors shrink-0"
+              className="group inline-flex items-center gap-2 text-sm text-accent hover:text-rosa transition-colors shrink-0"
             >
               Ver todos os projetos
               <ArrowUpRight
@@ -37,7 +37,7 @@ export function FeaturedProjects() {
             <Reveal key={p.slug} delay={i * 0.1}>
               <Link
                 href={`/projects/${p.slug}`}
-                className="group block h-full rounded-xl border border-border bg-bg-surface hover:bg-bg-elevated hover:border-border-strong transition-all p-6 md:p-8"
+                className="group block h-full rounded-xl border border-border bg-bg-surface hover:bg-bg-elevated hover:border-rosa/40 transition-all p-6 md:p-8"
               >
                 <div className="flex items-center justify-between mb-6">
                   <Badge variant="accent">{p.category}</Badge>
@@ -46,7 +46,7 @@ export function FeaturedProjects() {
                   </span>
                 </div>
 
-                <h3 className="text-xl md:text-2xl font-semibold tracking-tight group-hover:text-accent transition-colors">
+                <h3 className="text-xl md:text-2xl font-semibold tracking-tight group-hover:text-rosa transition-colors">
                   {p.name}
                 </h3>
 
@@ -70,7 +70,7 @@ export function FeaturedProjects() {
                   )}
                 </div>
 
-                <div className="mt-6 pt-6 border-t border-border flex items-center gap-2 text-sm text-accent">
+                <div className="mt-6 pt-6 border-t border-border flex items-center gap-2 text-sm text-rosa">
                   <span>Ver case study</span>
                   <ArrowUpRight
                     size={14}

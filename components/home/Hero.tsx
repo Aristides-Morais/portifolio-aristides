@@ -12,14 +12,14 @@ export function Hero() {
     <section className="relative pt-16 md:pt-24 pb-20 md:pb-28 overflow-hidden">
       <div
         aria-hidden
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-accent/[0.08] blur-[120px] rounded-full pointer-events-none"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-rosa/[0.12] blur-[120px] rounded-full pointer-events-none"
       />
 
       <Container className="relative">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
           <div>
             <div className="flex items-center gap-4 mb-6">
-              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-accent/20 shrink-0 shadow-lg shadow-accent/10">
+              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-rosa/40 shrink-0 shadow-lg shadow-rosa/20">
                 <Image
                   src="/images/aristides-morais-800.webp"
                   alt="Aristides Morais"
@@ -33,7 +33,7 @@ export function Hero() {
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-balance leading-[1.05]">
               Construo aplicações web que{" "}
-              <span className="text-accent">resolvem problemas reais</span>.
+              <span className="text-rosa">resolvem problemas reais</span>.
             </h1>
 
             <p className="mt-6 text-lg text-text-muted max-w-xl text-pretty">

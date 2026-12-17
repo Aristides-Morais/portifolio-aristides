@@ -2,22 +2,36 @@
 
 /* ============================================
    DESIGN SYSTEM — Aristides Morais
+   Paleta do vídeo: Fundo escuro + Azul + Rosa Neon que acende
    Dark mode é o principal. Light mode opcional.
    ============================================ */
 
 :root {
-  /* Dark mode (padrão) */
-  --bg: #0A0A0B;
+  /* Dark mode (padrão) - Combo 1 do vídeo */
+  --bg: #0A0A0A;
   --bg-surface: #111114;
-  --bg-elevated: #17171B;
+  --bg-elevated: #171717;
   --border: #1F1F23;
   --border-strong: #2A2A30;
   --text: #F5F5F7;
-  --text-muted: #A1A1AA;
-  --text-subtle: #71717A;
-  --accent: #3B82F6;
-  --accent-hover: #2563EB;
-  --accent-soft: rgba(59, 130, 246, 0.12);
+  --text-muted: #D8D8CA;
+  --text-subtle: #A1A1AA;
+
+  /* Cor base */
+  --accent: #5CC8FF;
+  --accent-hover: #3BB8F5;
+  --accent-soft: rgba(92, 200, 255, 0.12);
+
+  /* Cor que acende - SÓ para CTA, destaque, hover */
+  --rosa: #FF2095;
+  --rosa-hover: #E00E82;
+  --rosa-soft: rgba(255, 32, 149, 0.12);
+
+  /* Acentos - usar com moderação */
+  --vermelho: #D41515;
+  --carmesim: #DC143C;
+  --verde: #0C7A3F;
+  --prata: #D8D8CA;
 }
 
 .light {
@@ -29,9 +43,16 @@
   --text: #09090B;
   --text-muted: #52525B;
   --text-subtle: #71717A;
-  --accent: #2563EB;
-  --accent-hover: #1D4ED8;
-  --accent-soft: rgba(37, 99, 235, 0.10);
+  --accent: #0284C7;
+  --accent-hover: #0369A1;
+  --accent-soft: rgba(2, 132, 199, 0.10);
+  --rosa: #E00E82;
+  --rosa-hover: #BE0C6E;
+  --rosa-soft: rgba(224, 14, 130, 0.10);
+  --vermelho: #D41515;
+  --carmesim: #DC143C;
+  --verde: #0C7A3F;
+  --prata: #52525B;
 }
 
 @theme inline {
@@ -46,6 +67,13 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --color-accent-soft: var(--accent-soft);
+  --color-rosa: var(--rosa);
+  --color-rosa-hover: var(--rosa-hover);
+  --color-rosa-soft: var(--rosa-soft);
+  --color-vermelho: var(--vermelho);
+  --color-carmesim: var(--carmesim);
+  --color-verde: var(--verde);
+  --color-prata: var(--prata);
 
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-mono-code), ui-monospace, monospace;
@@ -85,12 +113,12 @@ body {
 }
 
 ::selection {
-  background-color: var(--accent);
-  color: #FFFFFF;
+  background-color: var(--rosa);
+  color: #0A0A0A;
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--rosa);
   outline-offset: 2px;
   border-radius: 6px;
 }

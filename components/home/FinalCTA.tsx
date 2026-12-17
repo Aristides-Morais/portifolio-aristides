@@ -11,14 +11,14 @@ export function FinalCTA() {
     <section className="py-20 md:py-32 border-t border-border">
       <Container>
         <Reveal>
-          <div className="relative rounded-2xl border border-border bg-bg-surface overflow-hidden p-10 md:p-16 text-center">
+          <div className="relative rounded-2xl border border-rosa/30 bg-bg-surface overflow-hidden p-10 md:p-16 text-center">
             <div
               aria-hidden
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-accent/[0.10] blur-[120px] rounded-full pointer-events-none"
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-rosa/[0.14] blur-[120px] rounded-full pointer-events-none"
             />
 
             <div className="relative">
-              <p className="font-mono text-xs uppercase tracking-widest text-accent mb-4">
+              <p className="font-mono text-xs uppercase tracking-widest text-rosa mb-4">
                 Vamos construir algo útil
               </p>
               <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-balance max-w-3xl mx-auto">

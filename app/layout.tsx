@@ -1,20 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono-code",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aristidesmorais.dev"),
@@ -42,12 +29,10 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0A0A0B" },
+    { media: "(prefers-color-scheme: dark)", color: "#0A0A0A" },
     { media: "(prefers-color-scheme: light)", color: "#FFFFFF" },
   ],
-  width: "device-width",
-  initialScale: 1,
-};
+}
 
 export default function RootLayout({
   children,
@@ -55,10 +40,10 @@ export default function RootLayout({
   return (
     <html
       lang="pt"
-      className={`${inter.variable} ${jetbrainsMono.variable} dark`}
+      className="dark"
       suppressHydrationWarning
     >
-      <body className="bg-bg text-text antialiased min-h-screen flex flex-col">
+      <body className="bg-bg text-text antialiased min-h-screen flex flex-col font-sans">
         <Navbar />
         <main className="flex-1 pt-16">{children}</main>
         <Footer />
