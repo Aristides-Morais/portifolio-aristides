@@ -1,6 +1,6 @@
 export const site = {
   name: "Aristides Morais",
-  role: "Full-Stack Developer",
+  role: "Full-Stack Developer & Consultor TI / Excel",
   location: "Luanda, Angola",
   languages: [
     { name: "Português", level: "Nativo" },
@@ -10,15 +10,14 @@ export const site = {
     whatsapp: "+244927051064",
     whatsappDisplay: "+244 927 051 064",
     email: "aristidesmorais64@gmail.com",
-    linkedin:
-      "https://www.linkedin.com/in/aristides-morais-892530353",
+    linkedin: "https://www.linkedin.com/in/aristides-morais-892530353",
     github: "https://github.com/Aristides-Morais",
   },
   availability: {
     open: true,
-    label: "Disponível para oportunidades",
+    label: "Disponível para projetos e oportunidades",
   },
-  resumeUrl: "/cv-aristides-morais.pdf", // [ADICIONAR PDF — Bloco 6]
+  resumeUrl: "/cv-aristides-morais.pdf",
 } as const;
 
 export const social = [
@@ -39,7 +38,9 @@ export const social = [
   },
   {
     name: "WhatsApp",
-    href: `https://wa.me/${site.contact.whatsapp.replace(/\D/g, "")}`,
+    href: `https://wa.me/${site.contact.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
+      "Olá Aristides! Vi o teu portfólio e gostaria de conversar sobre um projeto ou serviço."
+    )}`,
     icon: "message-circle",
   },
 ] as const;

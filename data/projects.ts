@@ -21,11 +21,59 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "dashboard-mercearia-modelo",
+    name: "Dashboard de Vendas e Stock — Mercearia Modelo",
+    category: "Excel Avançado & Automação",
+    summary:
+      "Sistema automatizado em Microsoft Excel (em Kwanza) com painel executivo de KPIs, ranking Top 5 produtos e alertas dinâmicos de reposição de stock.",
+    problem:
+      "Pequenas mercearias e lojas comerciais registam vendas em folhas desorganizadas ou cadernos, sem visibilidade do faturamento diário/mensal em Kwanzas (Kz) e descobrindo que um produto acabou apenas quando o cliente procura na prateleira.",
+    goal:
+      "Criar uma ferramenta completa, visual e à prova de erros de digitação em Excel que automatizasse o cálculo de vendas, desse baixa automática no stock e alertasse visualmente produtos abaixo do nível mínimo.",
+    solution:
+      "Estruturei o ficheiro em 3 abas interligadas (Dashboard, Vendas e Stock) utilizando Tabelas Oficiais Estruturadas (tblVendas e tblStock). Conectei os lançamentos de vendas ao inventário com fórmulas condicionais e validação de dados em lista suspensa, alimentando um painel executivo com cartões KPI e gráfico dinâmico.",
+    stack: [
+      "Microsoft Excel",
+      "Tabelas Estruturadas",
+      "SOMASE / SOMASES",
+      "CONT.SE / SE",
+      "Validação de Dados",
+      "Formatação Condicional",
+      "Dashboards & KPIs",
+    ],
+    features: [
+      "4 Cartões KPI dinâmicos em Kwanza (Kz): Vendas Hoje (14.000,00 Kz), Últimos 7 Dias (54.850,00 Kz), Este Mês (56.350,00 Kz) e Nº de Vendas Hoje com atualização automática via HOJE()",
+      "Ranking automático Top 5 Produtos Mais Vendidos (Café, Arroz, Açúcar, Leite e Pão) com gráfico de barras e rótulos de dados",
+      "Bloco de Alerta dinâmico 'Produtos em Falta' destacando itens com estado REPOR (ex.: Açúcar e Eka) em vermelho",
+      "Aba Vendas (tblVendas) com lista suspensa ligada ao Stock (=Stock!$A$2:$A$7) para eliminar erros de digitação e destaque automático de produtos esgotados",
+      "Aba Stock (tblStock) com baixa automática de quantidades vendidas via SOMASE e semáforo visual (REPOR em vermelho / OK em verde)",
+    ],
+    challenges: [
+      "Garantir que o operador não escrevesse nomes de produtos diferentes (ex.: 'Acucar' vs 'Açúcar'), o que quebraria as somas automáticas.",
+      "Tratar diferenças de sintaxe regional do Excel em Português (SOMASE vs SOMA.SE) e fórmulas de intervalo de datas dinâmicas para os últimos 7 dias e mês corrente.",
+      "Criar hierarquia visual clara no Dashboard (fundo azul-escuro #1F3864 com contraste branco/amarelo e alertas semânticos) para leitura rápida pelo dono do negócio.",
+    ],
+    decisions: [
+      "Uso de Referências Estruturadas (tblVendas[Valor Total], tblStock[Produto]) em vez de intervalos fixos para que o dashboard cresça automaticamente a cada nova linha registada.",
+      "Separação rigorosa entre camada de visualização (Dashboard), registo operacional (Vendas) e controlo de inventário (Stock).",
+      "Bloqueio preventivo de erros através de Validação de Dados e Formatação Condicional baseada em fórmulas.",
+    ],
+    result:
+      "Um sistema de gestão comercial pronto a usar por qualquer mercearia ou loja em Angola sem custos mensais de software, reduzindo falhas de caixa e rupturas de stock.",
+    lessons:
+      "Nem todo negócio precisa de um sistema web complexo desde o primeiro dia. Dominar Excel avançado permite entregar automação imediata, visual e de baixo custo para pequenos comerciantes.",
+    screenshots: [],
+    liveDemo: undefined,
+    github: undefined,
+    year: "2026",
+    featured: true,
+  },
+  {
     slug: "kanda",
     name: "Kanda",
     category: "E-commerce / Full-Stack",
     summary:
-      "Plataforma de e-commerce completa desenhada como a montra online dos negócios geridos pelo Zenda, com sincronização de stock em tempo real.",
+      "Loja virtual integrada ao sistema de gestão Zenda, permitindo que negócios locais vendam online com atualização automática de produtos disponíveis em stock.",
     problem:
       "Os negócios que usam o Zenda precisavam de uma presença online para vender, mas criar uma loja separada causaria problemas de stock duplicado (vender online algo que já saiu no balcão físico) e exigiria gerir dois sistemas diferentes.",
     goal:
@@ -68,7 +116,7 @@ export const projects: Project[] = [
       "Uma plataforma de e-commerce totalmente funcional e integrada ao ecossistema Zenda, permitindo aos comerciantes vender online sem dores de cabeça operacionais.",
     lessons:
       "Trabalhar com Monorepos e transações ACID exige um rigor técnico elevado. A consistência de dados é o pilar de qualquer sistema de e-commerce e, resolvê-la na base de dados, evita inúmeros bugs no frontend.",
-    screenshots: [], // Vazio porque não vais colocar fotos
+    screenshots: [],
     liveDemo: "https://kanda-web-cyan.vercel.app",
     github: "https://github.com/Aristides-Morais/zenda",
     year: "2026",
@@ -79,7 +127,7 @@ export const projects: Project[] = [
     name: "Zenda",
     category: "SaaS / Full-Stack",
     summary:
-      "Plataforma SaaS multi-tenant para gestão de pequenos negócios (vendas, stock e despesas) com dashboard em tempo real.",
+      "Sistema completo de gestão para pequenos negócios: controla vendas, estoque e despesas em tempo real num painel simples, eliminando cadernos e falhas no fecho de caixa.",
     problem:
       "Pequenos negócios em Angola (mercearias, salões, restaurantes) gerem stock, vendas e despesas em cadernos de papel, perdendo dinheiro por falta de controlo e cálculo errado de lucro.",
     goal:
@@ -126,145 +174,143 @@ export const projects: Project[] = [
       "/projects/zenda/produtos.png",
       "/projects/zenda/vendas.png",
       "/projects/zenda/clientes.png",
-      "/projects/zenda/despesas.png",
-      "/projects/zenda/faturacao.png",
-    ],
-    liveDemo: "https://zenda-83pw.vercel.app",
-    github: "https://github.com/Aristides-Morais/zenda",
-    year: "2026",
-    featured: true,
-  },
-  {
-    slug: "minhalojapos",
-    name: "MinhaLojaPOS",
-    category: "Sistema de Gestão / POS",
-    summary:
-      "Sistema completo de gestão de vendas que corre localmente, acessível pelo navegador, sem depender de internet nem de servidores externos.",
-    problem:
-      "Soluções POS acessíveis, robustas e autónomas são escassas para comerciantes que não podem depender de infraestrutura de rede ou de serviços cloud pagos.",
-    goal:
-      "Construir um sistema de ponto de venda completo que funcionasse offline, fosse fácil de instalar num único ficheiro e protegesse comercialmente o software.",
-    solution:
-      "Desenvolvi o MinhaLojaPOS — uma aplicação Flask empacotada num único executável Windows. O sistema inclui ponto de venda, gestão de stock, emissão de facturas, relatórios e autenticação, com licenciamento offline baseado em HMAC-SHA256.",
-    stack: [
-      "Python 3",
-      "Flask",
-      "SQLite",
-      "Jinja2",
-      "Werkzeug",
-      "HTML5",
-      "CSS3",
-      "JavaScript (ES6)",
-      "PyInstaller",
-      "HMAC-SHA256",
-    ],
-    features: [
-      "Ponto de venda com carrinho e controlo de quantidades em tempo real",
-      "Gestão de stock com atualização automática e alertas de stock baixo",
-      "Emissão de facturas com número sequencial e opção de impressão",
-      "Relatórios por forma de pagamento, produtos mais vendidos e totais diários",
-      "Autenticação com senhas encriptadas (hashing) e alteração de senha",
-      "Licenciamento offline por ID único de máquina, sem internet",
-    ],
-    challenges: [
-      "Criar um mecanismo de licenciamento funcional sem qualquer ligação à internet",
-      "Garantir que a chave secreta de geração de licenças fosse única por instalação",
-      "Empacotar toda a aplicação (Flask + templates + base de dados + assets) num único ficheiro .exe",
-    ],
-    decisions: [
-      "Flask em vez de Django por ser mais leve e suficiente para uma aplicação local desktop-like",
-      "SQLite em vez de PostgreSQL/MySQL por ser embutido, sem servidor e ideal para operação offline",
-      "PyInstaller com --onefile --windowed para simplificar a distribuição ao cliente final",
-    ],
-    result:
-      "Software funcional, distribuído num único executável, capaz de operar autonomamente sem internet em ambiente real de loja.",
-    lessons:
-      "Trabalhar offline-first força decisões de arquitetura mais rigorosas — cada dependência externa é um risco.",
-    screenshots: [
-      "/projects/minhalojapos/carrinho.png",
-      "/projects/minhalojapos/factura.png",
-      "/projects/minhalojapos/relatorio.png",
-      "/projects/minhalojapos/admin.png",
-      "/projects/minhalojapos/admin2.png",
-      "/projects/minhalojapos/ativacao.png",
-    ],
-    liveDemo: undefined,
-    github: undefined,
-    year: "2025",
-    featured: false,
-  },
-  {
-    slug: "portfolio-maria-graca",
-    name: "Portfólio Maria Graça",
-    category: "Website para Cliente",
-    summary:
-      "Website profissional personalizado para Maria Graça Gamboa Simão, profissional de cabeleireiro e beleza com mais de 20 anos de experiência.",
-    problem:
-      "A cliente precisava de uma presença online profissional para apresentar os seus serviços e organizar os seus conteúdos de forma elegante.",
-    goal:
-      "Criar uma identidade visual digital adaptada à atividade e uma estrutura de páginas profissional e responsiva.",
-    solution:
-      "Desenvolvi um website personalizado utilizando Python e Flask no backend, com templates Jinja2, HTML e CSS no frontend. O foco foi a organização de conteúdos e a apresentação dos serviços de forma profissional.",
-    stack: ["Python", "Flask", "HTML", "CSS", "Jinja2"],
-    features: [
-      "Website profissional personalizado",
-      "Apresentação de serviços de beleza",
-      "Organização e estruturação de conteúdos",
-      "Identidade visual adaptada à atividade",
-    ],
-    challenges: [
-      "Adaptar a identidade visual à área de estética e beleza."
-    ],
-    decisions: [
-      "Uso de Flask e Jinja2 pela simplicidade de deploy e gestão de templates."
-    ],
-    result: "Website entregue e funcional para a cliente.",
-    lessons: "Trabalhar diretamente com o cliente exige comunicação clara e foco nas necessidades reais do negócio.",
-    screenshots: [
-      "/projects/portfolio-maria-graca/pagina.png",
-      "/projects/portfolio-maria-graca/contato.png",
-      "/projects/portfolio-maria-graca/contato2.png",
-    ],
-    liveDemo: undefined,
-    github: undefined,
-    year: "2026",
-    featured: false, 
-  },
-  {
-    slug: "portifolio-pessoal",
-    name: "Portfólio Pessoal",
-    category: "Website / Case Study",
-    summary:
-      "Este próprio portfólio — construído com Next.js, TypeScript e Tailwind. Ele próprio serve como prova técnica das minhas capacidades.",
-    problem:
-      "Precisava de uma presença profissional que demonstrasse, na prática, a minha capacidade de construir produtos web.",
-    goal:
-      "Criar um portfólio que funcionasse ele próprio como prova técnica: arquitetura limpa, performance, SEO, acessibilidade e design cuidado.",
-    solution:
-      "Construí uma aplicação Next.js 16 com TypeScript e Tailwind v4, design system próprio em dark mode, componentes reutilizáveis, SEO estruturado e deploy em produção.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-    features: [
-      "Design system com dark/light mode",
-      "Componentes reutilizáveis",
-      "SEO completo com metadata por página",
-      "Acessibilidade e performance otimizadas",
-    ],
-    challenges: ["Manter identidade visual consistente sem duplicar código"],
-    decisions: ["Next.js App Router pela SEO nativa e simplicidade de rotas"],
-    result: "Portfólio publicado, rápido e preparado para crescer.",
-    lessons: "Construir o próprio portfólio ensina mais sobre produto do que qualquer tutorial.",
-    screenshots: [],
-    liveDemo: undefined,
-    github: "https://github.com/Aristides-Morais",
-    year: "2026",
-    featured: false,
-  },
+"/projects/zenda/despesas.png",
+"/projects/zenda/faturacao.png",
+],
+liveDemo: "https://zenda-83pw.vercel.app",
+github: "https://github.com/Aristides-Morais/zenda",
+year: "2026",
+featured: true,
+},
+{
+slug: "minhalojapos",
+name: "MinhaLojaPOS",
+category: "Sistema de Gestão / POS",
+summary:
+"Sistema completo de gestão de vendas que corre localmente, acessível pelo navegador, sem depender de internet nem de servidores externos.",
+problem:
+"Soluções POS acessíveis, robustas e autónomas são escassas para comerciantes que não podem depender de infraestrutura de rede ou de serviços cloud pagos.",
+goal:
+"Construir um sistema de ponto de venda completo que funcionasse offline, fosse fácil de instalar num único ficheiro e protegesse comercialmente o software.",
+solution:
+"Desenvolvi o MinhaLojaPOS — uma aplicação Flask empacotada num único executável Windows. O sistema inclui ponto de venda, gestão de stock, emissão de facturas, relatórios e autenticação, com licenciamento offline baseado em HMAC-SHA256.",
+stack: [
+"Python 3",
+"Flask",
+"SQLite",
+"Jinja2",
+"Werkzeug",
+"HTML5",
+"CSS3",
+"JavaScript (ES6)",
+"PyInstaller",
+"HMAC-SHA256",
+],
+features: [
+"Ponto de venda com carrinho e controlo de quantidades em tempo real",
+"Gestão de stock com atualização automática e alertas de stock baixo",
+"Emissão de facturas com número sequencial e opção de impressão",
+"Relatórios por forma de pagamento, produtos mais vendidos e totais diários",
+"Autenticação com senhas encriptadas (hashing) e alteração de senha",
+"Licenciamento offline por ID único de máquina, sem internet",
+],
+challenges: [
+"Criar um mecanismo de licenciamento funcional sem qualquer ligação à internet",
+"Garantir que a chave secreta de geração de licenças fosse única por instalação",
+"Empacotar toda a aplicação (Flask + templates + base de dados + assets) num único ficheiro .exe",
+],
+decisions: [
+"Flask em vez de Django por ser mais leve e suficiente para uma aplicação local desktop-like",
+"SQLite em vez de PostgreSQL/MySQL por ser embutido, sem servidor e ideal para operação offline",
+"PyInstaller com --onefile --windowed para simplificar a distribuição ao cliente final",
+],
+result:
+"Software funcional, distribuído num único executável, capaz de operar autonomamente sem internet em ambiente real de loja.",
+lessons:
+"Trabalhar offline-first força decisões de arquitetura mais rigorosas — cada dependência externa é um risco.",
+screenshots: [
+"/projects/minhalojapos/carrinho.png",
+"/projects/minhalojapos/factura.png",
+"/projects/minhalojapos/relatorio.png",
+"/projects/minhalojapos/admin.png",
+"/projects/minhalojapos/admin2.png",
+"/projects/minhalojapos/ativacao.png",
+],
+liveDemo: undefined,
+github: undefined,
+year: "2025",
+featured: false,
+},
+{
+slug: "portfolio-maria-graca",
+name: "Portfólio Maria Graça",
+category: "Website para Cliente",
+summary:
+"Website profissional personalizado para Maria Graça Gamboa Simão, profissional de cabeleireiro e beleza com mais de 20 anos de experiência.",
+problem:
+"A cliente precisava de uma presença online profissional para apresentar os seus serviços e organizar os seus conteúdos de forma elegante.",
+goal:
+"Criar uma identidade visual digital adaptada à atividade e uma estrutura de páginas profissional e responsiva.",
+solution:
+"Desenvolvi um website personalizado utilizando Python e Flask no backend, com templates Jinja2, HTML e CSS no frontend. O foco foi a organização de conteúdos e a apresentação dos serviços de forma profissional.",
+stack: ["Python", "Flask", "HTML", "CSS", "Jinja2"],
+features: [
+"Website profissional personalizado",
+"Apresentação de serviços de beleza",
+"Organização e estruturação de conteúdos",
+"Identidade visual adaptada à atividade",
+],
+challenges: ["Adaptar a identidade visual à área de estética e beleza."],
+decisions: [
+"Uso de Flask e Jinja2 pela simplicidade de deploy e gestão de templates.",
+],
+result: "Website entregue e funcional para a cliente.",
+lessons:
+"Trabalhar diretamente com o cliente exige comunicação clara e foco nas necessidades reais do negócio.",
+screenshots: [
+"/projects/portfolio-maria-graca/pagina.png",
+"/projects/portfolio-maria-graca/contato.png",
+"/projects/portfolio-maria-graca/contato2.png",
+],
+liveDemo: undefined,
+github: undefined,
+year: "2026",
+featured: false,
+},
+{
+slug: "portifolio-pessoal",
+name: "Portfólio Pessoal",
+category: "Website / Case Study",
+summary:
+"Este próprio portfólio — construído com Next.js, TypeScript e Tailwind. Ele próprio serve como prova técnica das minhas capacidades.",
+problem:
+"Precisava de uma presença profissional que demonstrasse, na prática, a minha capacidade de construir produtos web.",
+goal:
+"Criar um portfólio que funcionasse ele próprio como prova técnica: arquitetura limpa, performance, SEO, acessibilidade e design cuidado.",
+solution:
+"Construí uma aplicação Next.js 16 com TypeScript e Tailwind v4, design system próprio em dark mode, componentes reutilizáveis, SEO estruturado e deploy em produção.",
+stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+features: [
+"Design system com paleta 60-30-10 (Preto, Verde Escuro e Carmesim)",
+"Componentes reutilizáveis",
+"SEO completo com metadata por página",
+"Acessibilidade e performance otimizadas",
+],
+challenges: ["Manter identidade visual consistente sem duplicar código"],
+decisions: ["Next.js App Router pela SEO nativa e simplicidade de rotas"],
+result: "Portfólio publicado, rápido e preparado para crescer.",
+lessons:
+"Construir o próprio portfólio ensina mais sobre produto do que qualquer tutorial.",
+screenshots: [],
+liveDemo: undefined,
+github: "https://github.com/Aristides-Morais",
+year: "2026",
+featured: false,
+},
 ];
-
 export function getProjectBySlug(slug: string) {
-  return projects.find((p) => p.slug === slug);
+return projects.find((p) => p.slug === slug);
 }
-
 export function getFeaturedProjects() {
-  return projects.filter((p) => p.featured);
+return projects.filter((p) => p.featured);
 }
