@@ -1,31 +1,73 @@
 export type SkillCategory = {
   title: string;
+  tag: string;
   items: string[];
 };
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Linguagens",
-    items: ["Python", "JavaScript", "TypeScript", "HTML5", "CSS3", "SQL"],
+    title: "Frontend & Interfaces",
+    tag: "Web",
+    items: [
+      "React 19 & Next.js (App Router)",
+      "TypeScript & JavaScript (ES6+)",
+      "Tailwind CSS & Design Systems",
+      "HTML5 Semântico & CSS3",
+      "Dashboards & Visualização (Recharts)",
+    ],
   },
   {
-    title: "Backend",
-    items: ["Flask", "Jinja2", "Werkzeug", "APIs REST"],
+    title: "Backend & APIs",
+    tag: "Servidor",
+    items: [
+      "Node.js & Express",
+      "Python 3 & Flask",
+      "APIs REST & Validação com Zod",
+      "Arquitetura Multi-tenant",
+      "Jinja2 & Werkzeug",
+    ],
   },
   {
-    title: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS"],
+    title: "Bases de Dados & Segurança",
+    tag: "Dados",
+    items: [
+      "PostgreSQL (Neon) & Prisma ORM",
+      "SQLite (Operação 100% Offline)",
+      "Transações SQL ACID",
+      "JWT, Refresh Tokens & Argon2",
+      "Licenciamento Offline (HMAC-SHA256)",
+    ],
   },
   {
-    title: "Base de Dados",
-    items: ["SQLite"],
+    title: "Excel Avançado & Office",
+    tag: "Gestão",
+    items: [
+      "Dashboards Executivos & KPIs",
+      "Tabelas Estruturadas & Referências",
+      "Fórmulas Avançadas (SOMASES, PROCV, SE, CONT.SE)",
+      "Validação de Dados & Formatação Condicional",
+      "Documentação & Relatórios no Word",
+    ],
   },
   {
-    title: "Segurança",
-    items: ["HMAC-SHA256", "Hashing de senhas", "Licenciamento offline"],
+    title: "Suporte Técnico & TI",
+    tag: "Infraestrutura",
+    items: [
+      "Instalação e Configuração de Windows",
+      "Pacote Microsoft Office & Ferramentas",
+      "Otimização e Manutenção de Software",
+      "Diagnóstico de Falhas e Backup",
+      "Suporte Presencial e Remoto",
+    ],
   },
   {
-    title: "Ferramentas",
-    items: ["Git", "GitHub", "VS Code", "PyInstaller", "PowerShell"],
+    title: "Ferramentas & Deploy",
+    tag: "DevOps",
+    items: [
+      "Git, GitHub & Monorepos (pnpm)",
+      "Vercel, Render & Docker",
+      "PyInstaller (Executáveis Windows)",
+      "VS Code & PowerShell",
+    ],
   },
 ];

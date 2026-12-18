@@ -5,38 +5,49 @@ import { Reveal } from "@/components/ui/Reveal";
 import { skillCategories } from "@/data/skills";
 
 export const metadata: Metadata = {
-  title: "Skills",
+  title: "Skills & Competências — Aristides Morais",
   description:
-    "Tecnologias e ferramentas que uso para construir aplicações web funcionais.",
+    "Competências técnicas em Desenvolvimento Full-Stack (Next.js, Node.js, Python), Excel Avançado, Dashboards e Suporte TI em Luanda.",
+  keywords: [
+    "Skills Full-Stack Angola",
+    "Excel Avançado Luanda",
+    "Desenvolvedor React Python",
+    "Suporte Técnico Informática Luanda",
+  ],
 };
 
 export default function SkillsPage() {
   return (
-    <section className="py-20 md:py-28">
+    <section className="py-20 md:py-28 bg-[#171717]">
       <Container>
         <Reveal>
           <SectionHeading
-            eyebrow="Tecnologias"
-            title="Skills"
-            description="Ferramentas que uso no dia-a-dia para construir software. Escolhidas pela adequação ao contexto — não por moda."
+            eyebrow="Competências"
+            title="Skills & Ferramentas"
+            description="Tecnologias de programação, automação em Excel e suporte técnico que utilizo para resolver problemas reais — escolhidas pela adequação ao negócio."
           />
         </Reveal>
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skillCategories.map((cat, i) => (
             <Reveal key={cat.title} delay={i * 0.05}>
-              <div className="rounded-xl border border-border bg-bg-surface p-6 h-full">
-                <h3 className="font-mono text-xs uppercase tracking-widest text-accent mb-5">
-                  {cat.title}
-                </h3>
-                <ul className="space-y-2.5">
+              <div className="rounded-xl border border-border bg-[#1F1F1F] hover:border-[#0C7A3F] transition-colors p-6 md:p-7 h-full">
+                <div className="flex items-center justify-between mb-5">
+                  <h3 className="font-mono text-xs uppercase tracking-widest text-[#0C7A3F] font-semibold">
+                    {cat.title}
+                  </h3>
+                  <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-[#0C7A3F]/15 text-[#0C7A3F] border border-[#0C7A3F]/30">
+                    {cat.tag}
+                  </span>
+                </div>
+                <ul className="space-y-3">
                   {cat.items.map((item) => (
                     <li
                       key={item}
-                      className="text-sm text-text-muted flex items-center gap-3"
+                      className="text-sm text-[#B3B3B3] flex items-center gap-3"
                     >
-                      <span className="w-1 h-1 rounded-full bg-accent shrink-0" />
-                      {item}
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#DC143C] shrink-0" />
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>

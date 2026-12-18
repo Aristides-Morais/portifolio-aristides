@@ -4,14 +4,14 @@ export const site = {
   location: "Luanda, Angola",
   languages: [
     { name: "Português", level: "Nativo" },
-    { name: "Inglês", level: "Conversação" },
+    { name: "Inglês", level: "Leitura Técnica & Comunicação" },
   ],
   contact: {
     whatsapp: "+244927051064",
     whatsappDisplay: "+244 927 051 064",
     email: "aristidesmorais64@gmail.com",
-    linkedin: "https://www.linkedin.com/in/aristides-morais-892530353",
-    github: "https://github.com/Aristides-Morais",
+    linkedin: "https://linkedin.com",
+    github: "https://github.com",
   },
   availability: {
     open: true,
@@ -38,7 +38,7 @@ export const social = [
   },
   {
     name: "WhatsApp",
-    href: `https://wa.me/${site.contact.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
+    href: `https://wa.me{site.contact.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
       "Olá Aristides! Vi o teu portfólio e gostaria de conversar sobre um projeto ou serviço."
     )}`,
     icon: "message-circle",
