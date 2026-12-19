@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     "Percurso profissional como Full-Stack Developer — projetos, funções e evolução técnica.",
 };
 
+
 export default function ExperiencePage() {
   return (
     <section className="py-20 md:py-28">
