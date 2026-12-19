@@ -8,22 +8,35 @@ const navLinks = [
   { label: "Sobre", href: "/about" },
   { label: "Projetos", href: "/projects" },
   { label: "Experiência", href: "/experience" },
+  { label: "Skills", href: "/skills" },
   { label: "Contacto", href: "/contact" },
 ];
 
 export function Footer() {
+  const waLink = `https://wa.me/${site.contact.whatsapp.replace(
+    /\D/g,
+    ""
+  )}?text=${encodeURIComponent(
+    "Olá Aristides! Vi o teu portfólio e gostaria de conversar."
+  )}`;
+
   return (
-    <footer className="border-t border-border mt-32">
+    <footer className="border-t border-border mt-24 bg-[#171717]">
       <Container>
         <div className="py-12 md:py-16 grid gap-10 md:grid-cols-3">
           <div>
-            <p className="font-semibold tracking-tight">{site.name}</p>
-            <p className="mt-1 text-sm text-text-muted">{site.role}</p>
-            <p className="mt-1 text-sm text-text-subtle">{site.location}</p>
+            <p className="text-lg font-bold tracking-tight text-white">
+              {site.name}
+              <span className="text-[#DC143C]">.</span>
+            </p>
+            <p className="mt-1.5 text-sm font-medium text-[#0C7A3F]">
+              {site.role}
+            </p>
+            <p className="mt-1 text-sm text-[#B3B3B3]">{site.location}</p>
           </div>
 
           <nav aria-label="Footer" className="md:justify-self-center">
-            <p className="text-xs font-mono uppercase tracking-widest text-text-subtle mb-3">
+            <p className="text-xs font-mono uppercase tracking-widest text-[#0C7A3F] font-semibold mb-3">
               Navegação
             </p>
             <ul className="space-y-2">
@@ -31,7 +44,7 @@ export function Footer() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="text-sm text-text-muted hover:text-text transition-colors"
+                    className="text-sm text-[#B3B3B3] hover:text-white transition-colors"
                   >
                     {l.label}
                   </Link>
@@ -41,20 +54,20 @@ export function Footer() {
           </nav>
 
           <div className="md:justify-self-end">
-            <p className="text-xs font-mono uppercase tracking-widest text-text-subtle mb-3">
-              Contacto
+            <p className="text-xs font-mono uppercase tracking-widest text-[#0C7A3F] font-semibold mb-3">
+              Contacto direto
             </p>
             <a
               href={`mailto:${site.contact.email}`}
-              className="block text-sm text-text-muted hover:text-text transition-colors"
+              className="block text-sm text-[#B3B3B3] hover:text-white transition-colors"
             >
               {site.contact.email}
             </a>
             <a
-              href={`https://wa.me/${site.contact.whatsapp.replace(/\D/g, "")}`}
+              href={waLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="block mt-1 text-sm text-text-muted hover:text-text transition-colors"
+              className="block mt-1.5 text-sm font-medium text-white hover:text-[#DC143C] transition-colors"
             >
               {site.contact.whatsappDisplay}
             </a>
@@ -63,11 +76,12 @@ export function Footer() {
         </div>
 
         <div className="py-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-text-subtle">
+          <p className="text-xs text-[#8E8E8E]">
             © {new Date().getFullYear()} {site.name}. Todos os direitos reservados.
           </p>
-          <p className="text-xs text-text-subtle font-mono">
-            Construído com Next.js & Tailwind
+          <p className="text-xs text-[#8E8E8E] font-mono">
+            Next.js <span className="text-[#0C7A3F]">•</span> TypeScript{" "}
+            <span className="text-[#DC143C]">•</span> Tailwind CSS
           </p>
         </div>
       </Container>
