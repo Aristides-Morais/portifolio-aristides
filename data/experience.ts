@@ -9,30 +9,30 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    role: "Programador Full Stack (Independente)",
-    company: "Trabalho independente",
+    role: "Full-Stack Developer & Consultor TI / Excel",
+    company: "Projetos Próprios & Clientes",
     period: "2023 — Presente",
     location: "Luanda, Angola",
     description:
-      "Desenvolvimento de aplicações web completas, sistemas de gestão e soluções tecnológicas orientadas a problemas reais. Experiência prática em Frontend, Backend, bases de dados e integração de sistemas.",
+      "Desenvolvimento de plataformas SaaS, lojas virtuais, sistemas de ponto de venda offline, dashboards automatizados em Excel e assistência técnica de software para negócios.",
     highlights: [
-      "Desenvolvimento do Zenda — plataforma SaaS multi-tenant para gestão de pequenos negócios.",
-      "Desenvolvimento do MinhaLojaPOS — sistema de ponto de venda offline com gestão de stock e dívidas.",
-      "Desenvolvimento do Portfólio Profissional para Maria Graça (Cabeleireira) — website personalizado com Flask e Jinja2.",
-      "Construção deste portfólio profissional em Next.js 16 + TypeScript + Tailwind.",
+      "Marka: plataforma multi-negócio com sites, reservas sem conflito (UTC+1) e pedidos integrados ao WhatsApp.",
+      "Zenda & Kanda: ecossistema SaaS de gestão empresarial e loja online sincronizada em tempo real.",
+      "MinhaLojaPOS: software local offline em Python/SQLite com licenciamento por hardware e fecho de turno.",
+      "Automação Office & Suporte TI: painéis de vendas/stock em Kwanzas no Excel e manutenção de sistemas Windows.",
     ],
   },
   {
-    role: "Formação e Projectos Pessoais",
-    company: "Autodidata",
-    period: "2022 — 2023",
+    role: "Operações Comerciais & Atendimento ao Público",
+    company: "Comércio, Restauração & Serviços",
+    period: "2019 — 2024",
     location: "Luanda, Angola",
     description:
-      "Formação contínua em desenvolvimento web full-stack, fundamentos de programação e evolução técnica através da construção de software real.",
+      "Atuação direta em atendimento ao cliente, receção, vendas, registo de dados e controlo operacional — base prática para desenhar sistemas que resolvem dores reais de balcão.",
     highlights: [
-      "Estudo aprofundado de Python, React, Node.js, Express e PostgreSQL.",
-      "Aprendizagem autónoma de Python através de aulas online (Prof. Gustavo Guanabara).",
-      "Desenvolvimento de projetos práticos para consolidação de conhecimentos.",
+      "Gestão de atendimento, receção e apoio direto a clientes e equipas operacionais.",
+      "Controlo de registos, caixa e fluxo diário de vendas e stock.",
+      "Comunicação clara, organização documental e resolução rápida de imprevistos.",
     ],
   },
 ];

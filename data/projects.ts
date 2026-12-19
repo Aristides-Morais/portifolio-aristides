@@ -283,7 +283,7 @@ result:
 lessons:
 "A sincronização entre canais físicos e digitais depende de transações seguras na base de dados.",
 screenshots: [],
-liveDemo: "vercel.app",
+liveDemo: "https://vercel.app",
 github: undefined,
 year: "2026",
 featured: false,
